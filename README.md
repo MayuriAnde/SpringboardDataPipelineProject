@@ -103,16 +103,6 @@ SELECT COUNT(*) FROM sales;
 
 SELECT * FROM sales;
 
-SELECT
-    event_name,
-    SUM(num_tickets) AS total_tickets_sold
-FROM sales
-WHERE trans_date >= DATE_SUB(CURDATE(), INTERVAL 1 MONTH)
-GROUP BY event_name
-ORDER BY total_tickets_sold DESC
-LIMIT 5;
-```
-
 ## Important Data Note
 
 The supplied CSV contains 10 fields and does not contain a header row. The Python loader therefore reads every row as data.
@@ -127,37 +117,3 @@ After a successful run, capture the terminal output in:
 logs/execution_log.txt
 ```
 
-Example format:
-
-```text
-Database connection successful.
-5 records loaded successfully.
-
-Here are the most popular tickets in the past month:
-- ...
-
-Database connection closed.
-```
-
-Replace the example output with the actual output from your successful run.
-
-## GitHub Submission
-
-Before pushing the project:
-
-1. Remove any passwords or secrets from the Python code.
-2. Verify the pipeline runs successfully.
-3. Save the successful terminal output in `logs/execution_log.txt`.
-4. Commit the project to Git.
-5. Push it to GitHub.
-
-Suggested commands:
-
-```bash
-git init
-git add .
-git commit -m "Build event ticket data pipeline"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
