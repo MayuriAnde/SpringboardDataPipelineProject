@@ -8,7 +8,7 @@ def get_db_connection():
     try:
         connection = mysql.connector.connect(
             user="root",
-            password="Test123!",
+            password="<password>",
             host="localhost",
             port=3306,
             database="ticket_system"
