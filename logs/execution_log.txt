@@ -1,0 +1,20 @@
+# Execution Log
+
+Run this command from the project root:
+
+python3 src/ticket_pipeline.py
+
+C:\Program Files\MySQL\MySQL Server 26.7\bin>cd C:\Users\MayuriPraveen\Documents\SpringboardDataPipelineProject
+
+C:\Users\MayuriPraveen\Documents\SpringboardDataPipelineProject>python3 src/ticket_pipeline.py
+Database connection successful.
+6 records loaded successfully.
+
+Here are the most popular tickets in the past month:
+- Washington Spirits vs Sky Blue FC: 15 tickets sold
+- Christmas Spectacular: 15 tickets sold
+- The North American International Auto Show: 12 tickets sold
+- Carlisle Ford Nationals: 3 tickets sold
+
+Database connection closed.
+
